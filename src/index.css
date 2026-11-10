@@ -72,6 +72,19 @@
   ::selection {
     @apply bg-accent text-ink;
   }
+  /* Outlined (transparent-fill) display text would otherwise become invisible
+     when selected, because its fill is transparent. Force a solid fill + drop
+     the stroke on selection so it stays readable. */
+  .text-stroke::selection,
+  .text-stroke *::selection,
+  .text-stroke-thin::selection,
+  .text-stroke-thin *::selection,
+  .text-stroke-faint::selection,
+  .text-stroke-faint *::selection {
+    color: var(--color-ink);
+    -webkit-text-stroke: 0;
+    background-color: var(--color-accent);
+  }
   :focus-visible {
     @apply outline-2 outline-offset-2 outline-accent;
   }

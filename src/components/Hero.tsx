@@ -144,11 +144,11 @@ export function Hero() {
         <div className="absolute inset-0 bg-[linear-gradient(to_right,rgb(255_255_255/0.035)_1px,transparent_1px),linear-gradient(to_bottom,rgb(255_255_255/0.035)_1px,transparent_1px)] bg-[size:76px_76px] [mask-image:radial-gradient(ellipse_70%_60%_at_50%_38%,black,transparent)]" />
         <motion.div
           style={{ opacity: reduce ? 1 : glowOpacity }}
-          className="absolute left-1/2 top-[36%] h-[380px] w-[380px] -translate-x-1/2 -translate-y-1/2 rounded-full bg-accent/12 blur-[140px]"
+          className="absolute left-1/2 top-[36%] h-[260px] w-[260px] -translate-x-1/2 -translate-y-1/2 rounded-full bg-accent/12 blur-[120px] sm:h-[380px] sm:w-[380px] sm:blur-[140px]"
         />
         <motion.div
           style={{ x: reduce ? 0 : spotX, y: reduce ? 0 : spotY }}
-          className="absolute left-1/2 top-[36%] h-[460px] w-[460px] -translate-x-1/2 -translate-y-1/2 rounded-full bg-fg/[0.03] blur-[140px]"
+          className="absolute left-1/2 top-[36%] h-[300px] w-[300px] -translate-x-1/2 -translate-y-1/2 rounded-full bg-fg/[0.03] blur-[120px] sm:h-[460px] sm:w-[460px] sm:blur-[140px]"
         />
       </div>
 
