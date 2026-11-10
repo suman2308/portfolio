@@ -34,19 +34,19 @@ export const cpLive: Record<string, { label: string; value: string }[]> = {
   "leetcode": [
     {
       "label": "Solved",
-      "value": "109"
+      "value": "122"
     },
     {
       "label": "Easy",
-      "value": "39"
+      "value": "41"
     },
     {
       "label": "Medium",
-      "value": "56"
+      "value": "64"
     },
     {
       "label": "Hard",
-      "value": "14"
+      "value": "17"
     }
   ]
 };

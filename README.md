@@ -71,7 +71,7 @@ To point the script at different profiles, edit the `HANDLES` map at the top of
 
 ## Certificates
 
-All eight verification PDFs live in `public/certificates/` and are linked from the
+All nine verification PDFs live in `public/certificates/` and are linked from the
 Certifications section. The three EduSkills AICTE virtual internships are:
 
 | Program | Duration | Window | Credential ID |
@@ -110,7 +110,7 @@ index.html                  metadata (SEO/OG/Twitter/JSON-LD Person schema) + fo
 scripts/
   fetch-cp-stats.mjs        build-time live CP stats fetcher (prebuild hook)
 public/
-  certificates/             the 8 verification PDFs linked from Certifications
+  certificates/             the 9 verification PDFs linked from Certifications
   images/                   optimized WebP/JPG assets (+ README asset map)
   resume/                   resume PDF + LaTeX source
   robots.txt, favicon.svg

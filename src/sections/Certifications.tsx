@@ -27,7 +27,7 @@ export function Certifications() {
                       <a
                         href={cert.url}
                         target="_blank"
-                        rel="noreferrer"
+                        rel="noopener noreferrer"
                         className="font-medium leading-snug tracking-tight underline-offset-4 transition-colors duration-200 hover:text-accent-bright hover:underline"
                       >
                         {cert.title}
@@ -43,7 +43,7 @@ export function Certifications() {
                     <a
                       href={cert.url}
                       target="_blank"
-                      rel="noreferrer"
+                      rel="noopener noreferrer"
                       className="mt-auto inline-flex items-center gap-1.5 pt-5 text-sm font-medium text-accent-bright transition-colors duration-200 hover:text-fg"
                     >
                       Verify credential

@@ -106,7 +106,7 @@ export function Nav() {
               <a
                 href={profile.links.github}
                 target="_blank"
-                rel="noreferrer"
+                rel="noopener noreferrer"
                 aria-label="GitHub profile"
                 className="hidden h-10 w-10 place-items-center rounded-full border border-line bg-panel text-muted transition-colors duration-200 hover:border-accent/50 hover:text-fg lg:grid"
               >
@@ -116,7 +116,7 @@ export function Nav() {
                 <a
                   href={profile.resumeUrl}
                   target="_blank"
-                  rel="noreferrer"
+                  rel="noopener noreferrer"
                   className="hidden items-center gap-1.5 rounded-full bg-accent px-4 py-2 text-sm font-medium text-ink transition-colors duration-200 hover:bg-accent-bright lg:inline-flex"
                 >
                   Resume
@@ -177,7 +177,7 @@ export function Nav() {
                 <a
                   href={profile.resumeUrl}
                   target="_blank"
-                  rel="noreferrer"
+                  rel="noopener noreferrer"
                   className="inline-flex items-center gap-1.5 rounded-full bg-accent px-5 py-2.5 text-sm font-medium text-ink transition-colors hover:bg-accent-bright"
                 >
                   Resume
@@ -187,7 +187,7 @@ export function Nav() {
               <a
                 href={profile.links.github}
                 target="_blank"
-                rel="noreferrer"
+                rel="noopener noreferrer"
                 aria-label="GitHub profile"
                 className="inline-flex items-center gap-1.5 rounded-full border border-line px-5 py-2.5 text-sm font-medium text-fg transition-colors hover:border-accent/60 hover:text-accent-bright"
               >

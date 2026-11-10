@@ -147,7 +147,7 @@ function ProjectCard({ project, index }: { project: Project; index: number }) {
                 <a
                   href={project.github}
                   target="_blank"
-                  rel="noreferrer"
+                  rel="noopener noreferrer"
                   className="inline-flex items-center gap-2 rounded-full border border-line px-5 py-2.5 text-sm font-medium text-fg transition-colors duration-300 hover:border-accent/60 hover:text-accent-bright"
                 >
                   <GithubIcon className="h-4 w-4" />
@@ -158,7 +158,7 @@ function ProjectCard({ project, index }: { project: Project; index: number }) {
                 <a
                   href={project.demo}
                   target="_blank"
-                  rel="noreferrer"
+                  rel="noopener noreferrer"
                   className="inline-flex items-center gap-2 rounded-full bg-accent px-5 py-2.5 text-sm font-medium text-ink transition-all duration-300 hover:-translate-y-0.5 hover:bg-accent-bright"
                 >
                   Live demo

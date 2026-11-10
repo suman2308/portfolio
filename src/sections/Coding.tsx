@@ -118,7 +118,7 @@ function PlatformCard({ platform, index }: { platform: Platform; index: number }
           <a
             href={platform.url}
             target="_blank"
-            rel="noreferrer"
+            rel="noopener noreferrer"
             className="mt-auto inline-flex items-center gap-1.5 pt-4 text-sm font-medium text-accent-bright transition-colors duration-200 hover:text-fg"
           >
             Visit profile
