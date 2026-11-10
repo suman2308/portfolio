@@ -74,7 +74,8 @@
   }
   /* Outlined (transparent-fill) display text would otherwise become invisible
      when selected, because its fill is transparent. Force a solid fill + drop
-     the stroke on selection so it stays readable. */
+     the stroke on selection so it stays readable. (Handles the case where the
+     outlined text ends up in the selection range despite user-select: none.) */
   .text-stroke::selection,
   .text-stroke *::selection,
   .text-stroke-thin::selection,
@@ -105,6 +106,20 @@
 }
 
 /* ---------- display text helpers ---------- */
+.text-stroke,
+.text-stroke-thin,
+.text-stroke-faint {
+  /* Outlined (transparent-fill) display text. user-select/pointer-events none
+     keep it out of text selections; position + z-index make it paint above any
+     selection highlight that overlaps it, so it never vanishes while dragging. */
+  user-select: none;
+  -webkit-user-select: none;
+  pointer-events: none;
+  position: relative;
+  z-index: 100;
+  isolation: isolate;
+  transform: translateZ(0);
+}
 .text-stroke {
   color: transparent;
   -webkit-text-stroke: 1.5px rgb(236 236 242 / 0.6);

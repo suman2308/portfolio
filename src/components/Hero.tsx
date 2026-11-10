@@ -160,12 +160,12 @@ export function Hero() {
         className="relative z-10 mx-auto mt-16 w-full max-w-6xl px-5 sm:mt-28 sm:px-8"
       >
         <div className="flex flex-col items-center justify-center gap-2 text-center">
-          <p className="flex items-center gap-2.5 font-mono text-[11px] uppercase tracking-[0.25em] text-muted">
+          <p className="flex select-none items-center gap-2.5 font-mono text-[11px] uppercase tracking-[0.25em] text-muted">
             <span className="h-1.5 w-1.5 animate-pulse-soft rounded-full bg-accent" />
             {profile.roles.join(" · ")}
             <span className="h-1.5 w-1.5 animate-pulse-soft rounded-full bg-accent" />
           </p>
-          <p className="hidden font-mono text-[11px] uppercase tracking-[0.25em] text-faint sm:block">
+          <p className="hidden select-none font-mono text-[11px] uppercase tracking-[0.25em] text-faint sm:block">
             Portfolio — {new Date().getFullYear()}
           </p>
         </div>
