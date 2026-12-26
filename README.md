@@ -71,14 +71,15 @@ To point the script at different profiles, edit the `HANDLES` map at the top of
 
 ## Certificates
 
-All nine verification PDFs live in `public/certificates/` and are linked from the
-Certifications section. The three EduSkills AICTE virtual internships are:
+All ten verification PDFs live in `public/certificates/` and are linked from the
+Certifications section. The four EduSkills AICTE virtual internships are:
 
 | Program | Duration | Window | Credential ID |
 |---|---|---|---|
 | AI Deployment & Automation | 10 weeks | Jan – Mar 2026 | `42C2841CCB3EE00CF2BB` |
 | Prompt Engineering for AI | 8 weeks | Apr – Jun 2026 | `4EF6BBA5772AB76A234E` |
 | DevOps & Cloud Automation | 8 weeks | Aug – Oct 2026 | `41FBB98CD82AE33A3E65` |
+| Blockchain Technology | 8 weeks | Dec 2026 | `2026-09F3F4E25D` |
 
 To add or replace a certificate: drop the PDF in `public/certificates/` (named by
 content) and add/ edit the entry in `certifications` in `src/data/portfolio.ts`.
@@ -110,7 +111,7 @@ index.html                  metadata (SEO/OG/Twitter/JSON-LD Person schema) + fo
 scripts/
   fetch-cp-stats.mjs        build-time live CP stats fetcher (prebuild hook)
 public/
-  certificates/             the 9 verification PDFs linked from Certifications
+  certificates/             the 10 verification PDFs linked from Certifications
   images/                   optimized WebP/JPG assets (+ README asset map)
   resume/                   resume PDF + LaTeX source
   robots.txt, favicon.svg

@@ -22,6 +22,8 @@ public/
     ├── DevOps_Cloud_Automation_Internship.pdf         # EduSkills AICTE, Aug–Oct 2026
     ├── Python_Programming_Training_Ardent.pdf         # Ardent, ID ARDENT/133057
     ├── Generative_AI_Training_Ardent.pdf              # Ardent, ID ARDENT/192400
+    ├── Data_Science_Python_TalentNext.pdf             # Wipro TalentNext, Jul-Oct 2026
+    ├── Blockchain_Technology_Internship.pdf           # EduSkills AICTE, Dec 2026
     └── MEAN_Full_Stack_Training_IALSD.pdf
 ```
 

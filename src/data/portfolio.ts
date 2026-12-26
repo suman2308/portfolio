@@ -68,7 +68,7 @@ export const stats = [
   { label: "Experience", value: "Fresher" },
   { label: "Projects shipped", value: 3 },
   { label: "Problems solved", value: 600 },
-  { label: "Certifications", value: 9 },
+  { label: "Certifications", value: 10 },
 ];
 
 export const heroMarquee = [
@@ -304,5 +304,12 @@ export const certifications: Certification[] = [
     year: "Jul-Oct 2026",
     url: "/certificates/Data_Science_Python_TalentNext.pdf",
     detail: "Digital Skills Readiness Program · Cert ID: TNext-SE-2026-DS_261720137",
+  },
+  {
+    title: "Blockchain Technology — Virtual Internship",
+    issuer: "EduSkills (AICTE · Ministry of Education)",
+    year: "2026",
+    url: "/certificates/Blockchain_Technology_Internship.pdf",
+    detail: "8-week program · Issued Dec 26, 2026 · ID 2026-09F3F4E25D",
   },
 ];
